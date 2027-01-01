@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mini Golf</title>
+  <link rel="stylesheet" href="styles.css?v=touch-origin-2">
+  <script defer src="js/levels.js?v=touch-origin-2"></script>
+  <script defer src="js/physics.js?v=touch-origin-2"></script>
+  <script defer src="js/game.js?v=touch-origin-2"></script>
+  <script defer src="js/renderer.js?v=touch-origin-2"></script>
+  <script defer src="js/input.js?v=touch-origin-2"></script>
+  <script defer src="js/ui.js?v=touch-origin-2"></script>
+  <script defer src="js/main.js?v=touch-origin-2"></script>
+</head>
+<body>
+  <main>
+    <section class="controls" aria-labelledby="title">
+      <h1 id="title">Mini Golf</h1>
+      <div class="score">
+        <span id="level"></span>
+        <span>Strokes <strong id="strokes">0</strong></span>
+        <span>Total <strong id="total">0</strong></span>
+      </div>
+      <h2 id="level-name" class="level-name"></h2>
+      <label class="power" for="power">Shot power <span id="percent">0%</span></label>
+      <meter id="power" min="0" max="100" value="0"></meter>
+      <p class="instructions" id="instructions">Drag back from anywhere on the course. Release to shoot.</p>
+      <button id="restart" type="button">Restart</button>
+      <button id="next-level" type="button" hidden>Next Level</button>
+      <p class="status" id="status" role="status"></p>
+    </section>
+    <div class="playfield">
+      <canvas id="course" aria-label="Mini golf course" aria-describedby="instructions">
+        Mini Golf requires a browser with Canvas support.
+      </canvas>
+    </div>
+    <section class="results" aria-labelledby="results-title" hidden>
+      <h2 id="results-title">Game Complete!</h2>
+      <dl id="results-list"></dl>
+      <p class="results-total">Total strokes <strong id="final-total"></strong></p>
+      <button id="play-again" type="button">Play Again</button>
+    </section>
+  </main>
+</body>
+</html>
